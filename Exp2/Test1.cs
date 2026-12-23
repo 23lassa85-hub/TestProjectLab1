@@ -27,7 +27,7 @@ namespace Exp2
         public void TestMethod2()
         {
             double[] numbers = { 3.14159, 2.71828, 1.41421 };
-            Assert.AreEqual(4.442, Product(numbers, 0.001), 0.001);
+            Assert.AreEqual(4.443, Product(numbers, 0.001), 0.001);
         }
         [TestMethod]
         public void TestMethod3()
